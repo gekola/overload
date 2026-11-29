@@ -328,9 +328,9 @@ CRATES="
 	rustix@1.1.5
 	rustversion@1.0.22
 	ryu@1.0.20
-	salsa-macro-rules@0.28.6
-	salsa-macros@0.28.6
-	salsa@0.28.6
+	salsa-macro-rules@0.28.7
+	salsa-macros@0.28.7
+	salsa@0.28.7
 	same-file@1.0.6
 	schemars@1.2.3
 	schemars_derive@1.2.3
