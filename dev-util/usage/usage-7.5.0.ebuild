@@ -32,7 +32,7 @@ CRATES="
 	bumpalo@3.20.4
 	bytes@1.12.2
 	cast@0.3.0
-	cc@1.11.3
+	cc@1.12.0
 	cfg-if@1.0.5
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
@@ -40,8 +40,8 @@ CRATES="
 	ciborium-io@0.2.2
 	ciborium-ll@0.2.2
 	ciborium@0.2.2
-	clap@4.6.9
-	clap_builder@4.6.7
+	clap@4.6.10
+	clap_builder@4.6.10
 	clap_derive@4.6.9
 	clap_lex@1.1.2
 	colorchoice@1.0.5
@@ -77,7 +77,7 @@ CRATES="
 	exec@0.3.1
 	expr-lang@2.1.0
 	fastrand@2.5.0
-	find-msvc-tools@0.1.15
+	find-msvc-tools@0.1.16
 	float-cmp@0.10.0
 	fnv@1.0.7
 	futures-channel@0.3.34
@@ -107,15 +107,15 @@ CRATES="
 	itertools@0.15.0
 	itoa@1.0.19
 	jiff-core@0.1.8
-	jiff-core@1.0.1
+	jiff-core@1.0.2
 	jiff-static@0.2.46
-	jiff-static@1.0.2
+	jiff-static@1.0.3
 	jiff-tzdb-platform@0.1.3
 	jiff-tzdb-platform@1.0.0
 	jiff-tzdb@0.1.10
 	jiff-tzdb@1.0.0
 	jiff@0.2.46
-	jiff@1.0.2
+	jiff@1.0.3
 	js-sys@0.3.107
 	libc@0.2.191
 	libyaml-rs@0.3.0
@@ -136,10 +136,10 @@ CRATES="
 	page_size@0.6.0
 	pastey@0.2.3
 	percent-encoding@2.3.2
-	pest@2.9.6
-	pest_derive@2.9.6
-	pest_generator@2.9.6
-	pest_meta@2.9.6
+	pest@2.9.7
+	pest_derive@2.9.7
+	pest_generator@2.9.7
+	pest_meta@2.9.7
 	pest_stack_guard@1.0.1
 	pin-project-lite@0.2.18
 	plotters-backend@0.3.7
@@ -170,8 +170,8 @@ CRATES="
 	regex-automata@0.4.19
 	regex-syntax@0.8.12
 	regex@1.13.2
-	rmcp-macros@3.11.0
-	rmcp@3.11.0
+	rmcp-macros@3.12.0
+	rmcp@3.12.0
 	roff@1.1.1
 	rustix@1.1.6
 	rustversion@1.0.23
@@ -190,7 +190,7 @@ CRATES="
 	serde_spanned@1.1.3
 	serde_with@3.25.0
 	serde_with_macros@3.25.0
-	sha2@0.11.1
+	sha2@0.11.3
 	shell-words@1.1.1
 	shlex@2.0.1
 	similar@2.7.0
@@ -213,10 +213,10 @@ CRATES="
 	tokio-macros@2.7.2
 	tokio-util@0.7.20
 	tokio@1.54.1
-	toml@1.2.2+spec-1.1.0
+	toml@1.2.3+spec-1.1.0
 	toml_datetime@1.1.3+spec-1.1.0
-	toml_edit@0.25.20+spec-1.1.0
-	toml_parser@1.1.6+spec-1.1.0
+	toml_edit@0.25.21+spec-1.1.0
+	toml_parser@1.1.7+spec-1.1.0
 	toml_writer@1.2.0+spec-1.1.0
 	tracing-attributes@0.1.31
 	tracing-core@0.1.36
@@ -254,8 +254,8 @@ CRATES="
 	winnow@1.0.5
 	yaml_serde@0.10.7
 	yansi@1.0.1
-	zerocopy-derive@0.8.64
-	zerocopy@0.8.64
+	zerocopy-derive@0.8.66
+	zerocopy@0.8.66
 	zmij@1.0.23
 "
 
