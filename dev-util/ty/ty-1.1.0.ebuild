@@ -29,8 +29,6 @@ CRATES="
 	arrayvec@0.7.8
 	assert_fs@1.1.4
 	async-trait@0.1.89
-	attribute-derive-macro@0.11.0
-	attribute-derive@0.11.0
 	autocfg@1.5.0
 	bit-set@0.8.0
 	bit-vec@0.8.0
@@ -53,7 +51,7 @@ CRATES="
 	cfg-if@1.0.4
 	cfg_aliases@0.2.1
 	chacha20@0.10.0
-	char_str@0.0.4
+	char_str@0.0.5
 	ciborium-io@0.2.2
 	ciborium-ll@0.2.2
 	ciborium@0.2.2
@@ -71,7 +69,6 @@ CRATES="
 	codspeed-divan-compat-walltime@6.0.0
 	codspeed-divan-compat@6.0.0
 	codspeed@6.0.0
-	collection_literals@1.0.2
 	colorchoice@1.0.4
 	colored@3.1.1
 	compact_str@0.10.0
@@ -138,13 +135,13 @@ CRATES="
 	futures-util@0.3.32
 	gen-lsp-types@0.11.0
 	generic-array@0.14.7
-	get-size-derive2@0.11.1
-	get-size2@0.11.1
+	get-size-derive2@0.12.0
+	get-size2@0.12.0
 	getrandom@0.2.16
 	getrandom@0.3.4
 	getrandom@0.4.2
 	glob@0.3.4
-	globset@0.4.20
+	globset@0.4.21
 	globwalk@0.9.1
 	half@2.6.0
 	hashbrown@0.14.5
@@ -164,7 +161,7 @@ CRATES="
 	id-arena@2.3.0
 	idna@1.1.0
 	idna_adapter@1.2.1
-	ignore@0.4.33
+	ignore@0.4.34
 	imara-diff@0.2.0
 	imperative@1.0.7
 	indexmap@2.14.2
@@ -174,7 +171,6 @@ CRATES="
 	inotify@0.11.0
 	insta-cmd@0.7.0
 	insta@1.49.0
-	interpolator@0.5.0
 	intrusive-collections@0.10.1
 	inventory@0.3.24
 	is-macro@0.3.8
@@ -209,10 +205,8 @@ CRATES="
 	litemap@0.8.0
 	lock_api@0.4.14
 	lock_api@0.5.0
-	log@0.4.34
+	log@0.4.35
 	lsp-server@0.10.0
-	manyhow-macros@0.14.1
-	manyhow@0.14.1
 	markdown@1.0.0
 	matchers@0.2.0
 	matchit@0.9.2
@@ -287,7 +281,6 @@ CRATES="
 	proc-macro-crate@3.5.0
 	proc-macro-error-attr2@2.0.0
 	proc-macro-error2@2.0.1
-	proc-macro-utils@0.10.0
 	proc-macro2@1.0.107
 	psm@0.1.32
 	ptr_meta@0.3.1
@@ -296,8 +289,6 @@ CRATES="
 	quick-xml@0.42.0
 	quickcheck@1.1.0
 	quickcheck_macros@1.2.0
-	quote-use-macros@0.9.0
-	quote-use@0.9.0
 	quote@1.0.47
 	r-efi@5.3.0
 	r-efi@6.0.0
@@ -375,9 +366,9 @@ CRATES="
 	terminal_size@0.4.4
 	terminfo@0.9.0
 	termtree@0.5.1
-	test-case-core@3.4.0
-	test-case-macros@3.4.0
-	test-case@3.4.0
+	test-case-core@3.4.1
+	test-case-macros@3.4.1
+	test-case@3.4.1
 	thin-vec@0.2.21
 	thiserror-impl@1.0.69
 	thiserror-impl@2.0.21
