@@ -24,7 +24,7 @@ CRATES="
 	anyhow@1.0.104
 	approx@0.5.1
 	ar_archive_writer@0.5.3
-	arc-swap@1.9.3
+	arc-swap@1.9.4
 	argfile@1.0.0
 	arrayvec@0.7.8
 	assert_fs@1.1.4
@@ -97,9 +97,6 @@ CRATES="
 	ctrlc@3.5.2
 	dashmap@6.2.1
 	datatest-stable@0.3.3
-	defmt-macros@1.1.0
-	defmt-parser@1.0.0
-	defmt@1.1.0
 	diff@0.1.13
 	difflib@0.4.0
 	digest@0.10.7
@@ -181,11 +178,11 @@ CRATES="
 	itertools@0.14.0
 	itertools@0.15.0
 	itoa@1.0.15
-	jiff-core@0.1.0
-	jiff-static@0.2.38
+	jiff-core@0.1.8
+	jiff-static@0.2.41
 	jiff-tzdb-platform@0.1.3
 	jiff-tzdb@0.1.4
-	jiff@0.2.38
+	jiff@0.2.41
 	jobserver@0.1.34
 	jod-thread@1.0.0
 	js-sys@0.3.100
@@ -224,7 +221,7 @@ CRATES="
 	nom@7.1.3
 	normalize-line-endings@0.3.0
 	notify-types@2.0.0
-	notify@8.2.1
+	notify@8.2.2
 	nu-ansi-term@0.50.1
 	num-traits@0.2.19
 	objc2-core-foundation@0.3.2
@@ -279,8 +276,6 @@ CRATES="
 	pretty_assertions@1.4.1
 	prettyplease@0.2.37
 	proc-macro-crate@3.5.0
-	proc-macro-error-attr2@2.0.0
-	proc-macro-error2@2.0.1
 	proc-macro2@1.0.107
 	psm@0.1.32
 	ptr_meta@0.3.1
@@ -334,7 +329,7 @@ CRATES="
 	serde_derive@1.0.229
 	serde_derive_internals@0.30.0
 	serde_json@1.0.154
-	serde_spanned@1.1.2
+	serde_spanned@1.1.3
 	serde_test@1.0.177
 	sha2@0.10.9
 	sharded-slab@0.1.7
@@ -345,7 +340,7 @@ CRATES="
 	similar@3.2.1
 	siphasher@1.0.1
 	slab@0.4.12
-	smallvec@1.16.4
+	smallvec@1.16.5
 	snapbox-macros@1.1.0
 	snapbox@1.2.2
 	stable_deref_trait@1.2.0
@@ -382,12 +377,12 @@ CRATES="
 	tinyvec@1.10.0
 	tinyvec_macros@0.1.1
 	toml@0.9.12+spec-1.1.0
-	toml@1.1.8+spec-1.1.0
+	toml@1.2.1+spec-1.1.0
 	toml_datetime@0.7.5+spec-1.1.0
-	toml_datetime@1.1.2+spec-1.1.0
+	toml_datetime@1.1.3+spec-1.1.0
 	toml_edit@0.25.12+spec-1.1.0
 	toml_parser@1.1.5+spec-1.1.0
-	toml_writer@1.1.3+spec-1.1.0
+	toml_writer@1.2.0+spec-1.1.0
 	tracing-attributes@0.1.31
 	tracing-core@0.1.36
 	tracing-flame@0.2.0
@@ -412,7 +407,7 @@ CRATES="
 	utf8-width@0.1.7
 	utf8_iter@1.0.4
 	utf8parse@0.2.2
-	uuid@1.29.0
+	uuid@1.29.2
 	valuable@0.1.1
 	version-ranges@0.1.1
 	version_check@0.9.5
