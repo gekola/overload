@@ -24,7 +24,7 @@ CRATES="
 	anyhow@1.0.104
 	approx@0.5.1
 	ar_archive_writer@0.5.3
-	arc-swap@1.9.4
+	arc-swap@1.9.5
 	argfile@1.0.0
 	arrayvec@0.7.8
 	assert_fs@1.1.4
@@ -49,8 +49,8 @@ CRATES="
 	castaway@0.2.4
 	cc@1.2.65
 	cfg-if@1.0.4
-	cfg_aliases@0.2.1
-	chacha20@0.10.0
+	cfg_aliases@0.2.2
+	chacha20@0.10.2
 	char_str@0.0.5
 	ciborium-io@0.2.2
 	ciborium-ll@0.2.2
@@ -178,11 +178,11 @@ CRATES="
 	itertools@0.14.0
 	itertools@0.15.0
 	itoa@1.0.15
-	jiff-core@0.1.8
-	jiff-static@0.2.41
-	jiff-tzdb-platform@0.1.3
-	jiff-tzdb@0.1.4
-	jiff@0.2.41
+	jiff-core@1.0.0
+	jiff-static@1.0.0
+	jiff-tzdb-platform@1.0.0
+	jiff-tzdb@1.0.0
+	jiff@1.0.0
 	jobserver@0.1.34
 	jod-thread@1.0.0
 	js-sys@0.3.100
@@ -218,6 +218,7 @@ CRATES="
 	munge_macro@0.4.7
 	natord@1.0.9
 	nix@0.31.3
+	nix@0.32.0
 	nom@7.1.3
 	normalize-line-endings@0.3.0
 	notify-types@2.0.0
@@ -265,7 +266,7 @@ CRATES="
 	phf_shared@0.11.3
 	phf_shared@0.13.1
 	phf_shared@0.14.0
-	pin-project-lite@0.2.16
+	pin-project-lite@0.2.19
 	pkg-config@0.3.32
 	portable-atomic-util@0.2.4
 	portable-atomic@1.13.1
@@ -289,7 +290,7 @@ CRATES="
 	r-efi@6.0.0
 	radium@0.7.0
 	rancor@0.1.1
-	rand@0.10.3
+	rand@0.10.4
 	rand@0.8.8
 	rand_core@0.10.0
 	rand_core@0.6.4
@@ -314,9 +315,9 @@ CRATES="
 	rustix@1.1.5
 	rustversion@1.0.22
 	ryu@1.0.20
-	salsa-macro-rules@0.28.7
-	salsa-macros@0.28.7
-	salsa@0.28.7
+	salsa-macro-rules@0.29.0
+	salsa-macros@0.29.0
+	salsa@0.29.0
 	same-file@1.0.6
 	schemars@1.2.3
 	schemars_derive@1.2.3
@@ -324,9 +325,9 @@ CRATES="
 	seahash@4.1.0
 	semver@1.0.27
 	serde-wasm-bindgen@0.6.5
-	serde@1.0.229
-	serde_core@1.0.229
-	serde_derive@1.0.229
+	serde@1.0.228
+	serde_core@1.0.228
+	serde_derive@1.0.228
 	serde_derive_internals@0.30.0
 	serde_json@1.0.154
 	serde_spanned@1.1.3
@@ -353,7 +354,7 @@ CRATES="
 	strum_macros@0.28.0
 	supports-hyperlinks@3.2.0
 	syn@2.0.119
-	syn@3.0.9
+	syn@3.0.10
 	synstructure@0.13.2
 	synstructure@0.14.0
 	tap@1.0.1
@@ -483,7 +484,7 @@ CRATES="
 	zerotrie@0.2.5
 	zerovec-derive@0.11.7
 	zerovec@0.11.9
-	zip@9.5.1
+	zip@9.6.0
 	zlib-rs@0.5.5
 	zmij@1.0.10
 	zstd-safe@8.2.0
