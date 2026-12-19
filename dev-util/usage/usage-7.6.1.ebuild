@@ -17,14 +17,14 @@ CRATES="
 	anstyle@1.0.15
 	ar_archive_writer@0.5.5
 	assert_cmd@2.2.2
-	autocfg@1.5.1
+	autocfg@1.5.2
 	base64@0.23.1
 	bit-set@0.11.1
 	bit-vec@0.10.2
 	bitflags@2.13.2
 	block-buffer@0.12.2
-	borsh-derive@1.8.1
-	borsh@1.8.1
+	borsh-derive@1.9.0
+	borsh@1.9.0
 	bpaf@0.9.29
 	bpaf_derive@0.5.26
 	bs58@0.5.1
@@ -32,11 +32,11 @@ CRATES="
 	bumpalo@3.20.4
 	bytes@1.12.2
 	cast@0.3.0
-	cc@1.13.0
+	cc@1.14.0
 	cfg-if@1.0.5
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
-	chrono@0.4.45
+	chrono@0.4.46
 	ciborium-io@0.2.2
 	ciborium-ll@0.2.2
 	ciborium@0.2.2
@@ -49,7 +49,7 @@ CRATES="
 	const-oid@0.10.3
 	core-foundation-sys@0.8.7
 	core_detect@1.0.0
-	cpufeatures@0.3.1
+	cpufeatures@0.3.2
 	criterion-plot@0.8.2
 	criterion@0.8.2
 	crossbeam-deque@0.8.8
@@ -57,7 +57,7 @@ CRATES="
 	crossbeam-utils@0.8.23
 	crunchy@0.2.4
 	crypto-common@0.2.2
-	ctor@1.0.14
+	ctor@1.0.15
 	darling@0.24.1
 	darling_core@0.24.1
 	darling_macro@0.24.1
@@ -69,7 +69,7 @@ CRATES="
 	either@1.19.0
 	encode_unicode@1.0.0
 	env_filter@2.1.0
-	env_logger@0.11.12
+	env_logger@0.11.13
 	equivalent@1.0.3
 	errno-dragonfly@0.1.2
 	errno@0.2.8
@@ -77,7 +77,7 @@ CRATES="
 	exec@0.3.1
 	expr-lang@2.1.0
 	fastrand@2.5.0
-	find-msvc-tools@0.1.17
+	find-msvc-tools@0.1.18
 	float-cmp@0.10.0
 	fnv@1.0.7
 	futures-channel@0.3.34
@@ -95,37 +95,37 @@ CRATES="
 	hashbrown@0.17.2
 	heck@0.5.0
 	hex@0.4.3
-	hybrid-array@0.4.15
+	hybrid-array@0.4.16
 	iana-time-zone-haiku@0.1.2
 	iana-time-zone@0.1.65
 	ident_case@1.0.1
 	indexmap@1.9.3
-	indexmap@2.14.2
+	indexmap@2.15.0
 	insta@1.49.0
 	is_terminal_polyfill@1.70.2
 	itertools@0.13.0
 	itertools@0.15.0
 	itoa@1.0.19
 	jiff-core@0.1.8
-	jiff-core@1.1.0
+	jiff-core@1.1.1
 	jiff-static@0.2.46
-	jiff-static@1.1.0
+	jiff-static@1.1.1
 	jiff-tzdb-platform@0.1.3
 	jiff-tzdb-platform@1.0.0
 	jiff-tzdb@0.1.10
 	jiff-tzdb@1.0.0
 	jiff@0.2.46
-	jiff@1.1.0
+	jiff@1.1.1
 	js-sys@0.3.107
 	libc@0.2.191
 	libyaml-rs@0.3.0
-	link-section@0.19.4
+	link-section@0.19.5
 	linktime-proc-macro@0.2.3
 	linux-raw-sys@0.12.1
 	log@0.4.35
 	memchr@2.8.4
 	miette@7.6.0
-	mio@1.2.5
+	mio@1.2.6
 	normalize-line-endings@0.3.0
 	num-conv@0.2.2
 	num-traits@0.2.19
@@ -160,7 +160,7 @@ CRATES="
 	quick-error@1.2.3
 	quote@1.0.47
 	r-efi@7.2.0
-	rand@0.10.4
+	rand@0.10.5
 	rand_core@0.10.1
 	rand_xorshift@0.5.0
 	rayon-core@1.13.0
@@ -170,8 +170,8 @@ CRATES="
 	regex-automata@0.4.19
 	regex-syntax@0.8.12
 	regex@1.13.2
-	rmcp-macros@3.12.1
-	rmcp@3.12.1
+	rmcp-macros@3.16.0
+	rmcp@3.16.0
 	roff@1.1.1
 	rustix@1.1.6
 	rustversion@1.0.23
@@ -182,9 +182,9 @@ CRATES="
 	schemars@1.2.3
 	schemars_derive@1.2.3
 	semver@1.0.28
-	serde@1.0.229
-	serde_core@1.0.229
-	serde_derive@1.0.229
+	serde@1.0.230
+	serde_core@1.0.230
+	serde_derive@1.0.230
 	serde_derive_internals@0.30.0
 	serde_json@1.0.157
 	serde_spanned@1.1.3
@@ -195,7 +195,7 @@ CRATES="
 	shlex@2.0.1
 	similar@2.7.0
 	slab@0.4.12
-	socket2@0.6.5
+	socket2@0.6.7
 	stacker@0.1.25
 	strsim@0.11.1
 	syn@2.0.119
@@ -212,15 +212,15 @@ CRATES="
 	tinyvec@1.13.3
 	tokio-macros@2.7.2
 	tokio-util@0.7.20
-	tokio@1.54.1
+	tokio@1.54.2
 	toml@1.2.3+spec-1.1.0
 	toml_datetime@1.1.3+spec-1.1.0
-	toml_edit@0.25.21+spec-1.1.0
+	toml_edit@0.25.22+spec-1.1.0
 	toml_parser@1.1.7+spec-1.1.0
 	toml_writer@1.2.0+spec-1.1.0
-	tracing-attributes@0.1.31
-	tracing-core@0.1.36
-	tracing@0.1.44
+	tracing-attributes@0.1.32
+	tracing-core@0.1.37
+	tracing@0.1.45
 	typenum@1.20.1
 	ucd-trie@0.1.8
 	unarray@0.1.4
