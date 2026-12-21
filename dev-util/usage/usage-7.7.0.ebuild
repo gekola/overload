@@ -22,7 +22,7 @@ CRATES="
 	bit-set@0.11.1
 	bit-vec@0.10.2
 	bitflags@2.13.2
-	block-buffer@0.12.2
+	block-buffer@0.12.3
 	borsh-derive@1.9.0
 	borsh@1.9.0
 	bpaf@0.9.29
@@ -32,7 +32,7 @@ CRATES="
 	bumpalo@3.20.4
 	bytes@1.12.2
 	cast@0.3.0
-	cc@1.14.0
+	cc@1.15.0
 	cfg-if@1.0.5
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
@@ -117,7 +117,7 @@ CRATES="
 	jiff@0.2.46
 	jiff@1.1.1
 	js-sys@0.3.107
-	libc@0.2.191
+	libc@0.2.192
 	libyaml-rs@0.3.0
 	link-section@0.19.5
 	linktime-proc-macro@0.2.3
