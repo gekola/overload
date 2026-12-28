@@ -32,7 +32,7 @@ CRATES="
 	bumpalo@3.20.4
 	bytes@1.12.2
 	cast@0.3.0
-	cc@1.15.0
+	cc@1.16.0
 	cfg-if@1.0.5
 	cfg_aliases@0.2.2
 	chacha20@0.10.2
@@ -75,7 +75,7 @@ CRATES="
 	errno@0.2.8
 	errno@0.3.15
 	exec@0.3.1
-	expr-lang@2.1.0
+	expr-lang@2.1.1
 	fastrand@2.5.0
 	find-msvc-tools@0.1.18
 	float-cmp@0.10.0
@@ -104,7 +104,7 @@ CRATES="
 	insta@1.49.0
 	is_terminal_polyfill@1.70.2
 	itertools@0.13.0
-	itertools@0.15.0
+	itertools@0.16.0
 	itoa@1.0.19
 	jiff-core@0.1.8
 	jiff-core@1.1.1
@@ -116,7 +116,7 @@ CRATES="
 	jiff-tzdb@1.0.0
 	jiff@0.2.46
 	jiff@1.1.1
-	js-sys@0.3.107
+	js-sys@0.3.108
 	libc@0.2.192
 	libyaml-rs@0.3.0
 	link-section@0.19.5
@@ -134,7 +134,7 @@ CRATES="
 	once_cell_polyfill@1.70.2
 	oorandom@11.1.5
 	page_size@0.6.0
-	pastey@0.2.3
+	pastey@0.2.4
 	percent-encoding@2.3.2
 	pest@2.9.7
 	pest_derive@2.9.7
@@ -153,7 +153,7 @@ CRATES="
 	predicates@3.1.4
 	pretty_assertions@1.4.1
 	proc-macro-crate@3.5.0
-	proc-macro2@1.0.107
+	proc-macro2@1.0.111
 	proptest@1.12.0
 	psm@0.1.32
 	pulldown-cmark@0.13.6
@@ -170,10 +170,10 @@ CRATES="
 	regex-automata@0.4.19
 	regex-syntax@0.8.12
 	regex@1.13.2
-	rmcp-macros@3.16.0
-	rmcp@3.16.0
+	rmcp-macros@3.17.0
+	rmcp@3.17.0
 	roff@1.1.1
-	rustix@1.1.6
+	rustix@1.1.7
 	rustversion@1.0.23
 	rusty-fork@0.3.1
 	ryu@1.0.23
@@ -203,8 +203,8 @@ CRATES="
 	tempfile@3.27.0
 	tera@2.4.0
 	termtree@0.5.1
-	thiserror-impl@2.0.21
-	thiserror@2.0.21
+	thiserror-impl@2.0.24
+	thiserror@2.0.24
 	time-core@0.1.9
 	time-macros@0.2.32
 	time@0.3.55
@@ -212,7 +212,7 @@ CRATES="
 	tinyvec@1.13.3
 	tokio-macros@2.7.2
 	tokio-util@0.7.20
-	tokio@1.54.2
+	tokio@1.55.0
 	toml@1.2.3+spec-1.1.0
 	toml_datetime@1.1.3+spec-1.1.0
 	toml_edit@0.25.22+spec-1.1.0
@@ -231,15 +231,15 @@ CRATES="
 	unicode-width@0.1.14
 	unicode-width@0.2.3
 	utf8parse@0.2.2
-	uuid@1.29.3
+	uuid@1.30.0
 	wait-timeout@0.2.1
 	walkdir@2.5.1
 	wasi@0.11.1+wasi-snapshot-preview1
-	wasm-bindgen-macro-support@0.2.130
-	wasm-bindgen-macro@0.2.130
-	wasm-bindgen-shared@0.2.130
-	wasm-bindgen@0.2.130
-	web-sys@0.3.107
+	wasm-bindgen-macro-support@0.2.131
+	wasm-bindgen-macro@0.2.131
+	wasm-bindgen-shared@0.2.131
+	wasm-bindgen@0.2.131
+	web-sys@0.3.108
 	winapi-i686-pc-windows-gnu@0.4.0
 	winapi-util@0.1.11
 	winapi-x86_64-pc-windows-gnu@0.4.0
