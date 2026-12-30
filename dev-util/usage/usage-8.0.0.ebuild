@@ -21,7 +21,7 @@ CRATES="
 	base64@0.23.1
 	bit-set@0.11.1
 	bit-vec@0.10.2
-	bitflags@2.13.2
+	bitflags@2.13.3
 	block-buffer@0.12.3
 	borsh-derive@1.9.0
 	borsh@1.9.0
@@ -106,6 +106,7 @@ CRATES="
 	itertools@0.13.0
 	itertools@0.16.0
 	itoa@1.0.19
+	jdx-err@0.1.1
 	jiff-core@0.1.8
 	jiff-core@1.1.1
 	jiff-static@0.2.46
@@ -124,7 +125,6 @@ CRATES="
 	linux-raw-sys@0.12.1
 	log@0.4.35
 	memchr@2.8.4
-	miette@7.6.0
 	mio@1.2.6
 	normalize-line-endings@0.3.0
 	num-conv@0.2.2
@@ -153,7 +153,7 @@ CRATES="
 	predicates@3.1.4
 	pretty_assertions@1.4.1
 	proc-macro-crate@3.5.0
-	proc-macro2@1.0.111
+	proc-macro2@1.0.113
 	proptest@1.12.0
 	psm@0.1.32
 	pulldown-cmark@0.13.6
@@ -170,8 +170,8 @@ CRATES="
 	regex-automata@0.4.19
 	regex-syntax@0.8.12
 	regex@1.13.2
-	rmcp-macros@3.17.0
-	rmcp@3.17.0
+	rmcp-macros@3.17.1
+	rmcp@3.17.1
 	roff@1.1.1
 	rustix@1.1.7
 	rustversion@1.0.23
@@ -199,12 +199,12 @@ CRATES="
 	stacker@0.1.25
 	strsim@0.11.1
 	syn@2.0.119
-	syn@3.0.10
+	syn@3.0.12
 	tempfile@3.27.0
 	tera@2.4.0
 	termtree@0.5.1
-	thiserror-impl@2.0.24
-	thiserror@2.0.24
+	thiserror-impl@2.0.27
+	thiserror@2.0.27
 	time-core@0.1.9
 	time-macros@0.2.32
 	time@0.3.55
@@ -212,7 +212,7 @@ CRATES="
 	tinyvec@1.13.3
 	tokio-macros@2.7.2
 	tokio-util@0.7.20
-	tokio@1.55.0
+	tokio@1.55.1
 	toml@1.2.3+spec-1.1.0
 	toml_datetime@1.1.3+spec-1.1.0
 	toml_edit@0.25.22+spec-1.1.0
@@ -228,7 +228,6 @@ CRATES="
 	unicode-general-category@1.1.0
 	unicode-ident@1.0.27
 	unicode-normalization@0.1.26
-	unicode-width@0.1.14
 	unicode-width@0.2.3
 	utf8parse@0.2.2
 	uuid@1.30.0
